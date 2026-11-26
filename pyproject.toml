@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nodepilot"
+version = "0.1.0"
+description = "Test proxy subscription endpoints and generate clean Clash/Mihomo configs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["requests>=2.32.3,<3", "PyYAML>=6.0.2,<7"]
+
+[project.scripts]
+nodepilot = "nodepilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nodepilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

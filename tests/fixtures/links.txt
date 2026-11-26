@@ -1,0 +1,6 @@
+# Offline examples: loopback port 1; credentials are fictional.
+vless://11111111-1111-4111-8111-111111111111@127.0.0.1:1?encryption=none&security=tls&type=ws&host=example.com&path=%2Fvless&sni=example.com#Sample%20VLESS
+vmess://eyJ2IjoiMiIsInBzIjoiU2FtcGxlIFZNZXNzIiwiYWRkIjoiMTI3LjAuMC4xIiwicG9ydCI6IjEiLCJpZCI6IjExMTExMTExLTExMTEtNDExMS04MTExLTExMTExMTExMTExMSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJleGFtcGxlLmNvbSIsInBhdGgiOiIvdm1lc3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJleGFtcGxlLmNvbSJ9
+trojan://sample-password@127.0.0.1:1?security=tls&sni=example.com#Sample%20Trojan
+ss://YWVzLTI1Ni1nY206c2FtcGxlLXBhc3N3b3Jk@127.0.0.1:1#Sample%20Shadowsocks
+hysteria2://sample-password@127.0.0.1:1?sni=example.com#Sample%20Hysteria2
